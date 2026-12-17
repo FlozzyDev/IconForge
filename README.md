@@ -2,6 +2,8 @@
 
 Turns a picture into an SVG you can edit: few shapes, few points, each colour a layer.
 
+**[Project site](https://iconforge.flozzydev.workers.dev)**: every test icon, traced both ways, with the points showing.
+
 Automatic tracers follow every pixel. A small cartoon icon comes out as hundreds of overlapping
 shapes and thousands of points, which is slow to open and painful to change. IconForge works the
 other way round. It decides which colours and areas matter, merges the rest into their neighbours,
