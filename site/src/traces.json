@@ -1,0 +1,182 @@
+{
+	"astronaut": {
+		"vtracer": {
+			"points": 3215,
+			"shapes": 405,
+			"kb": 223,
+			"likeness": 0.806,
+			"w": 208,
+			"h": 224,
+			"drawn": 3215
+		},
+		"iconforge": {
+			"points": 552,
+			"shapes": 80,
+			"kb": 19,
+			"likeness": 0.914,
+			"w": 208,
+			"h": 224,
+			"drawn": 533
+		}
+	},
+	"bear": {
+		"vtracer": {
+			"points": 9982,
+			"shapes": 680,
+			"kb": 711,
+			"likeness": 0.782,
+			"w": 720,
+			"h": 720,
+			"drawn": 9982
+		},
+		"iconforge": {
+			"points": 1635,
+			"shapes": 70,
+			"kb": 51,
+			"likeness": 0.908,
+			"w": 720,
+			"h": 720,
+			"drawn": 1631
+		}
+	},
+	"blackhole": {
+		"vtracer": {
+			"points": 6164,
+			"shapes": 777,
+			"kb": 417,
+			"likeness": 0.719,
+			"w": 224,
+			"h": 232,
+			"drawn": 6164
+		},
+		"iconforge": {
+			"points": 1056,
+			"shapes": 80,
+			"kb": 36,
+			"likeness": 0.825,
+			"w": 224,
+			"h": 232,
+			"drawn": 1053
+		}
+	},
+	"dino": {
+		"vtracer": {
+			"points": 3799,
+			"shapes": 591,
+			"kb": 256,
+			"likeness": 0.842,
+			"w": 248,
+			"h": 248,
+			"drawn": 3799
+		},
+		"iconforge": {
+			"points": 787,
+			"shapes": 101,
+			"kb": 28,
+			"likeness": 0.939,
+			"w": 248,
+			"h": 248,
+			"drawn": 775
+		}
+	},
+	"fox": {
+		"vtracer": {
+			"points": 7993,
+			"shapes": 970,
+			"kb": 542,
+			"likeness": 0.82,
+			"w": 256,
+			"h": 328,
+			"drawn": 7993
+		},
+		"iconforge": {
+			"points": 1248,
+			"shapes": 147,
+			"kb": 44,
+			"likeness": 0.894,
+			"w": 256,
+			"h": 328,
+			"drawn": 1236
+		}
+	},
+	"geode": {
+		"vtracer": {
+			"points": 6213,
+			"shapes": 612,
+			"kb": 390,
+			"likeness": 0.781,
+			"w": 176,
+			"h": 192,
+			"drawn": 6213
+		},
+		"iconforge": {
+			"points": 1269,
+			"shapes": 108,
+			"kb": 42,
+			"likeness": 0.809,
+			"w": 176,
+			"h": 192,
+			"drawn": 1248
+		}
+	},
+	"hat": {
+		"vtracer": {
+			"points": 985,
+			"shapes": 197,
+			"kb": 65,
+			"likeness": 0.734,
+			"w": 160,
+			"h": 104,
+			"drawn": 985
+		},
+		"iconforge": {
+			"points": 196,
+			"shapes": 19,
+			"kb": 6,
+			"likeness": 0.884,
+			"w": 160,
+			"h": 104,
+			"drawn": 196
+		}
+	},
+	"honeyjar": {
+		"vtracer": {
+			"points": 5475,
+			"shapes": 540,
+			"kb": 382,
+			"likeness": 0.778,
+			"w": 200,
+			"h": 216,
+			"drawn": 5475
+		},
+		"iconforge": {
+			"points": 1076,
+			"shapes": 102,
+			"kb": 36,
+			"likeness": 0.837,
+			"w": 200,
+			"h": 216,
+			"drawn": 1068
+		}
+	},
+	"rocket": {
+		"vtracer": {
+			"points": 2710,
+			"shapes": 405,
+			"kb": 197,
+			"likeness": 0.853,
+			"w": 216,
+			"h": 232,
+			"drawn": 2710
+		},
+		"iconforge": {
+			"points": 372,
+			"shapes": 42,
+			"kb": 13,
+			"likeness": 0.906,
+			"w": 216,
+			"h": 232,
+			"drawn": 354
+		}
+	}
+}
