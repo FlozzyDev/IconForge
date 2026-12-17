@@ -1,0 +1,35 @@
+[project]
+name = "iconforge"
+version = "0.2.0"
+description = "Turn a picture into a clean, layered SVG with few points"
+requires-python = ">=3.10"
+license = "MIT"
+readme = "README.md"
+dependencies = [
+    "numpy==2.2.6",
+    "opencv-python==4.11.0.86",
+    "pillow==11.2.1",
+    "scikit-image==0.25.2",
+    "scipy>=1.15",
+    "resvg-py>=0.5",
+    "rembg==2.0.66",
+    "onnxruntime-gpu[cuda,cudnn]==1.22.0",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+]
+
+[dependency-groups]
+bench = [
+    "vtracer>=0.6.15",
+    "httpx",
+]
+
+[tool.uv]
+# ONNX Runtime 1.22 fails to start cuDNN builds much newer than the one it was made with.
+constraint-dependencies = ["nvidia-cudnn-cu12<9.9"]
+# The CUDA packages must resolve to versions that ship Windows and Linux wheels.
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]

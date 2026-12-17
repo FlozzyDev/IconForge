@@ -1,0 +1,14 @@
+.env
+venv/
+.venv/
+*.egg-info/
+__pycache__
+assets/input_images/*
+backend/background_remover/output/*
+output/
+frontend/node_modules/
+frontend/dist/
+/docs/path-simplification.md
+work/
+bench/out/
+media/
